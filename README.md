@@ -20,7 +20,9 @@ My current work focuses on **Rust systems programming, GPU-accelerated computing
 
 ### 🖥️ [FocalDesk — A Rust-Based Wayland Desktop Environment](https://github.com/sjweiler?tab=repositories&q=FocalDesk)
 
-**188,000+ lines of Rust | 68+ crates | Open Source**
+<!-- focaldesk-stats:start -->
+**220,628 lines of Rust | 78 crates | Open Source**
+<!-- focaldesk-stats:end -->
 
 FocalDesk is an independently developed Linux desktop environment built around performance, extensibility, modern graphics, and integrated artificial intelligence.
 
