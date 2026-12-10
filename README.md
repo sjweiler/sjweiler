@@ -110,6 +110,16 @@ Selected credentials:
 
 ---
 
+## Professional Affiliations
+
+- **[Association for Computing Machinery (ACM)](https://www.acm.org/)**  
+  Professional Member — December 2026–Present
+
+- **[USENIX — The Advanced Computing Systems Association](https://www.usenix.org/)**  
+  Advocate Member — December 2026–Present
+
+---
+
 ## Current Engineering Focus
 
 - Advancing FocalDesk's Vulkan rendering and desktop architecture
